@@ -36,7 +36,7 @@
     "@vercel/blob": "^2.8.0",
     "@vercel/functions": "^3.9.11",
     "ai": "^7.0.127",
-    "astro": "^7.3.5",
+    "astro": "^7.5.3",
     "clsx": "^2.1.1",
     "embla-carousel-react": "^8.6.0",
     "lucide-react": "^1.57.0",
